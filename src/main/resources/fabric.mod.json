@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "bjmaps",
+  "version": "1.0.0",
+  "name": "BJ Maps",
+  "description": "F tasteri biraju blackjack mapu u dropperu.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.bjmaps.BjMapsClient"] },
+  "mixins": ["bjmaps.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}
